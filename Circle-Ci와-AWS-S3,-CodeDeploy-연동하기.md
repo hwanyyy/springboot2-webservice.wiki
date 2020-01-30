@@ -1,6 +1,6 @@
 # Circle Ci와 AWS S3, CodeDeploy 연동하기
 
-- EC2가 CodeDeploy르 연동 받을 수 있게 IAM 역할을 생성합니다.
+EC2가 CodeDeploy를 연동 받을 수 있게 IAM 역할을 생성합니다.
 
 먼저 설정하기 전에 **사용자**를 추가하는 것과 **역할**을 만드는 것은 다르다는 것을 이해할 필요가 있습니다.
 
